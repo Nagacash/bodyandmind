@@ -94,9 +94,9 @@ export const ROUTE_SEO: Record<string, PageSeo> = {
   '/team': {
     title: 'Team – Trainer & Coaches Hamburg | body & mind',
     description:
-      'Das Team von body & mind: Natalie Zimmermann, Jerry, Juri und Erhan — Personal Training, Boxen, Ernährung und Recovery in Hamburg Rothenbaum.',
+      'Das Team von body & mind: Natalie Zimmermann, Juri und Erhan — Personal Training, Boxen, Ernährung und Recovery in Hamburg Rothenbaum.',
     answerLead:
-      'Das Team bei body & mind in Hamburg umfasst Natalie Zimmermann sowie Jerry, Juri und Erhan — qualifizierte Trainer und Coaches für Premium-Privattraining, Boxen und ganzheitliche Betreuung.',
+      'Das Team bei body & mind in Hamburg umfasst Natalie Zimmermann sowie Juri und Erhan — qualifizierte Trainer und Coaches für Premium-Privattraining, Boxen und ganzheitliche Betreuung.',
     keywords:
       'Personal Trainer Team Hamburg, Natalie Zimmermann Team, Privattraining Coaches Hamburg',
   },

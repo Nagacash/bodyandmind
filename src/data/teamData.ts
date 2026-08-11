@@ -15,13 +15,6 @@ export const TEAM_MEMBERS: TeamMember[] = [
     imageSrc: '/team/Natalie.webp',
   },
   {
-    id: 'jerry',
-    name: 'Jerry',
-    role: 'Personal Trainer · Box- & Kickbox-Coach',
-    bio: 'Bachelor of Arts in Fitnesökonomie. Zertifizierter Trainer (B- und A-Lizenz), Ernährungsberater und Athletiktrainer (B-Lizenz). Bietet EMS-Training an. Ehemaliger semi-professioneller Fußballspieler, heute Fußballtrainer sowie Box- und Kickbox-Coach.',
-    imageSrc: '/team/Jerry.webp',
-  },
-  {
     id: 'juri',
     name: 'Juri',
     role: 'Personal Trainer · Ernährungswissenschaft',
@@ -30,9 +23,9 @@ export const TEAM_MEMBERS: TeamMember[] = [
   },
   {
     id: 'erhan',
-    name: 'Erhan',
-    role: 'Personal Trainer',
-    bio: 'Erhan ergänzt das Team mit fundiertem 1:1-Coaching im privaten Studio-Setting. Schwerpunkt auf technisch sauberem Training, individueller Betreuung und nachhaltiger Progression — abgestimmt auf deine Ziele in FLOW, FORM und Recovery.',
+    name: 'Erhan Aydogan',
+    role: 'Personal Trainer · Studioleitung',
+    bio: 'Personal Trainer mit über zehn Jahren Erfahrung im Kampfsport, unter anderem als Box- und Kickboxtrainer. Erfahrung in der Betreuung und im Training von Menschen im Alter von 3 bis 80 Jahren. Sportmanagement-Student mit besonderer Stärke in individueller Trainingsplanung, Motivation und persönlicher Betreuung.',
     imageSrc: '/team/Erhan.webp',
   },
 ];
