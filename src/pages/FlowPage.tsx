@@ -1,6 +1,5 @@
 import React from 'react';
 import { PillarType } from '../types';
-import { Flame, Target, Zap } from 'lucide-react';
 import { PageHero } from '../components/ui/PageHero';
 import { SectionLabel } from '../components/ui/SectionLabel';
 import { CtaBanner } from '../components/ui/CtaBanner';
@@ -27,7 +26,7 @@ export const FlowPage: React.FC<FlowPageProps> = ({ onOpenBooking }) => {
   return (
     <div className="page-section-gap page-shell max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 font-body">
       <PageHero
-        badge="SÄULE 01 · BOXEN & KICKBOXEN"
+        badge="BOXEN & KICKBOXEN"
         title="FLOW – Box Privattraining & Kickboxen in Hamburg."
         description="Privates 1:1 Boxen und Kickboxen als mentales Ventil: Stressabbau, Fokus und Energie im Premium-Setting – ohne Leistungsdruck oder Ringkämpfe."
         imageSrc="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?q=80&w=1600&auto=format&fit=crop"
@@ -42,21 +41,17 @@ export const FlowPage: React.FC<FlowPageProps> = ({ onOpenBooking }) => {
           <div className="max-w-2xl space-y-2">
             <SectionLabel>Die Wirkungsweise</SectionLabel>
             <h2 className="font-display text-2xl sm:text-3xl text-white font-normal uppercase">
-              Drei Säulen des FLOW-Prinzips
+              Das FLOW-Prinzip
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { num: '01', title: 'Stress abbauen', desc: 'Gezielte Schläge gegen Pratzen lassen angestauten Alltagsdruck und mentale Belastung augenblicklich weichen.', icon: Flame },
-              { num: '02', title: 'Energie freisetzen', desc: 'Dynamische Bewegungsabläufe kurbeln das Herz-Kreislauf-System an und bringen frische Vitalität in deinen Körper.', icon: Zap },
-              { num: '03', title: 'Fokus & Präsenz', desc: 'Kombinationen erfordern 100% Aufmerksamkeit im Hier und Jetzt. Gedanken an Arbeit verschwinden augenblicklich.', icon: Target },
+              { title: 'Stress abbauen', desc: 'Gezielte Schläge gegen Pratzen lassen angestauten Alltagsdruck und mentale Belastung augenblicklich weichen.' },
+              { title: 'Energie freisetzen', desc: 'Dynamische Bewegungsabläufe kurbeln das Herz-Kreislauf-System an und bringen frische Vitalität in deinen Körper.' },
+              { title: 'Fokus & Präsenz', desc: 'Kombinationen erfordern 100% Aufmerksamkeit im Hier und Jetzt. Gedanken an Arbeit verschwinden augenblicklich.' },
             ].map((item) => (
-              <div key={item.num} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-all">
-                <div className="flex items-center justify-between text-accent">
-                  <item.icon className="w-6 h-6" />
-                  <span className="font-mono text-xs font-bold">{item.num}</span>
-                </div>
+              <div key={item.title} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-all">
                 <h3 className="font-display text-xl text-white font-normal uppercase">{item.title}</h3>
                 <p className="text-xs text-muted leading-relaxed">{item.desc}</p>
               </div>

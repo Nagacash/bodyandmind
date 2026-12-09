@@ -1,10 +1,7 @@
-import { NavItem, PricingCard, RecoveryModule, Testimonial } from '../types';
+import { NavItem, RecoveryModule, Testimonial } from '../types';
 
 export const NAV_ITEMS: NavItem[] = [
-  { id: 'flow', label: 'FLOW', path: '/flow' },
-  { id: 'form', label: 'FORM', path: '/form' },
-  { id: 'recovery', label: 'Recovery', path: '/recovery' },
-  { id: 'pricing', label: 'Mitgliedschaften', path: '/mitgliedschaften' },
+  { id: 'angebote', label: 'Angebote', path: '/angebote' },
   { id: 'about', label: 'Über uns', path: '/ueber-uns' },
   { id: 'team', label: 'Team', path: '/team' },
   { id: 'contact', label: 'Kontakt', path: '/kontakt' },
@@ -17,8 +14,8 @@ export const STUDIO_INFO = {
   locationName: 'Rothenbaumchaussee 156',
   cityPostal: '20149 Hamburg',
   district: 'Rotherbaum',
-  email: 'info@nataliezimmermann.de',
-  phoneDisplay: '040 / 53790578',
+  email: 'bodyandmindhh@outlook.de',
+  phoneDisplay: '040 / 53790578 · 0176 70416560',
   phoneTel: '+494053790578',
   /** Digits only (E.164 without +) — WhatsApp & wa.me */
   whatsappPhone: '4917624688929',
@@ -32,130 +29,26 @@ export const STUDIO_INFO = {
     'Recovery-Anwendungen (IHHT, Atemtraining, Nervensystem-Regulation u. a.) dienen der Regeneration und dem Wohlbefinden und stellen keine medizinische Heilbehandlung dar. Sie ersetzen keine ärztliche Diagnose oder Therapie.',
 };
 
-export const SUMMER_SPECIAL = {
-  title: 'Summer Special (Neukunden-Aktion)',
-  period: '09.07. – 19.08.2026',
-  badge: 'Exklusives Sommerangebot',
-  options: [
-    {
-      id: 'SUMMER_SPECIAL_A',
-      name: 'Option A: 3x Personal Training (FLOW / FORM)',
-      price: 333,
-      originalPrice: 390,
-      description: '3 individuelle 1:1 Personal Training Einheiten nach Wahl (Boxing/Kickboxing oder Stärke/Athletik).',
-      savings: 'Du sparst 57 €',
-    },
-    {
-      id: 'SUMMER_SPECIAL_B',
-      name: 'Option B: 3x PT + 3x Recovery',
-      price: 500,
-      originalPrice: null,
-      description: '3x Personal Training kombiniert mit 3x gezielten Recovery-Modulen (z.B. IHHT, Infrarot oder Atemtraining).',
-      savings: 'Maximale Synergie aus Training & Erholung',
-    },
+export const WINTER_OFFER = {
+  title: 'Winterangebot',
+  period: '01.12.2026 – 15.01.2027',
+  headline: 'Lass den Winter nicht über deine Motivation bestimmen.',
+  packages: [
+    { id: 'WINTER_FLOW', pillar: 'FLOW' as const, name: 'FLOW', units: 24, pricePerUnit: 110, total: 2640 },
+    { id: 'WINTER_FORM', pillar: 'FORM' as const, name: 'FORM', units: 24, pricePerUnit: 120, total: 2880 },
   ],
+  trialPrice: 60,
+  recoveryPrice: 70,
 };
-
-export const PRICING_CARDS: PricingCard[] = [
-  {
-    id: 'flow-essential',
-    pillar: 'FLOW',
-    tier: 'Essential',
-    rhythm: '4 Wochen (1x / Woche)',
-    pricePerSession: 130,
-    totalSessions: 4,
-    totalPrice: 520,
-    details: '4 Sessions gesamt = 520 €',
-    features: [
-      '1x wöchentlich 1:1 FLOW Session',
-      'Box- & Kickbox-Technik als mentales Ventil',
-      'Fokus & Stressabbau im geschützten Raum',
-      'Persönlicher Fortschritts-Check',
-    ],
-  },
-  {
-    id: 'flow-professional',
-    pillar: 'FLOW',
-    tier: 'Professional',
-    isPopular: true,
-    rhythm: '8 Wochen (2x / Woche)',
-    pricePerSession: 120,
-    totalSessions: 16,
-    totalPrice: 1920,
-    details: '16 Sessions gesamt = 1.920 €',
-    features: [
-      '2x wöchentlich intensive 1:1 FLOW Einheiten',
-      'Nachhaltiger Stressabbau & mentale Klarheit',
-      'Intensives Technik- & Ausdauertraining',
-      'Optimierte Frequenz für spürbare Resilienz',
-      'Flexibles Umterminieren inklusive',
-    ],
-  },
-  {
-    id: 'form-essential',
-    pillar: 'FORM',
-    tier: 'Essential',
-    rhythm: '4 Wochen (1x / Woche)',
-    pricePerSession: 140,
-    totalSessions: 4,
-    totalPrice: 560,
-    details: '4 Sessions gesamt = 560 € (inkl. individueller Trainingsplanung)',
-    features: [
-      '1x wöchentlich 1:1 FORM Session',
-      'Inklusive maßgeschneiderter Trainingsplanung',
-      'Haltungskorrektur & funktioneller Kraftaufbau',
-      'Anpassung an deinen körperlichen Ist-Zustand',
-    ],
-  },
-  {
-    id: 'form-professional',
-    pillar: 'FORM',
-    tier: 'Professional',
-    isPopular: true,
-    rhythm: '8 Wochen (2x / Woche)',
-    pricePerSession: 130,
-    totalSessions: 16,
-    totalPrice: 2080,
-    details: '16 Sessions gesamt = 2.080 € (inkl. individueller Trainingsplanung)',
-    features: [
-      '2x wöchentlich gezieltes 1:1 FORM Coaching',
-      'Ganzheitliches Athletik- & Stabilitätstraining',
-      'Detaillierte Bewegungsanalyse & Fortschrittssteuerung',
-      'Schonendes Gelenk- & Mobilitätstraining',
-      'Priorisierte Terminvergabe',
-    ],
-  },
-];
 
 export const RECOVERY_MODULES: RecoveryModule[] = [
   {
-    id: 'compression',
-    title: 'Recovery & Compression',
-    tagline: 'Gezielte Entlastung für müde Muskeln',
-    description: 'Pneumatische Beinkompression fördert die Durchblutung und beschleunigt den Abtransport von Stoffwechselzwischenprodukten. Perfekt nach intensiven Einheiten.',
-    benefits: ['Entspannung der Beine', 'Förderung der Regeneration', 'Spürbare Leichtigkeit'],
-  },
-  {
-    id: 'ihht',
-    title: 'IHHT-Höhentraining',
-    tagline: 'Regeneration für Energie & Wohlbefinden',
-    description: 'Intervall-Hypoxie-Hyperoxie-Training nutzt kontrollierten Wechsel von Sauerstoffgehalten zur Unterstützung der natürlichen Selbsterneuerungsprozesse deines Körpers.',
-    benefits: ['Unterstützt die Regeneration', 'Fördert tiefes Wohlbefinden', 'Sanfte Tiefenentspannung'],
-  },
-  {
-    id: 'breath',
-    title: 'Atem & Entspannung',
-    tagline: 'Nervensystem-Regulation & mentale Balance',
-    description: 'Gezieltes Atemtraining reguliert das vegetative Nervensystem, senkt das Stresslevel und bringt deinen Geist in einen klaren, ruhigen Fokus.',
-    benefits: ['Senkung des Sympathikus-Tonus', 'Innere Ruhe auf Knopfdruck', 'Verbesserter Schlaf'],
-  },
-  {
-    id: 'infrared',
-    title: 'Infrarot-Recovery',
-    tagline: 'Tiefenwärme & ergonomische Regeneration',
-    description: 'Verbindung von wohltuendem Infrarot-Rotlicht mit integrierter Massagesessel-Behandlung zur Lösung tief sitzender Muskelverspannungen.',
-    benefits: ['Tiefenwärme für Gelenke & Muskeln', 'Entlastung der Wirbelsäule', 'Sanfter Stressabbau'],
-    isNew: true,
+    id: 'zirkel',
+    title: 'Recovery Zirkel',
+    tagline: 'Streckbank, Massage & Gefäßtherapie in einem Ablauf',
+    description:
+      'Schuhmann-System-Streckbank, anschließend Massagesessel, danach zum Runterfahren eine BEMER-Gefäßtherapiematte. Alle Bestandteile werden in Kombination mit dem ATP-Ionic-Stim-Gerät und Infrarot-Lichttherapie angeboten.',
+    benefits: ['Schuhmann-System-Streckbank', 'Massagesessel', 'BEMER-Gefäßtherapiematte', 'Kombiniert mit ATP Ionic Stim & Infrarot-Lichttherapie'],
   },
 ];
 
@@ -183,7 +76,6 @@ export const TESTIMONIALS: Testimonial[] = [
 export const CORE_PILLARS = [
   {
     id: 'flow',
-    number: '01',
     name: 'FLOW',
     tagline: 'Bewegung als mentales Ventil',
     summary: 'Boxen und Kickboxen für Fokus, Energiefreisetzung und nachhaltigen Stressabbau im privaten Setting.',
@@ -191,7 +83,6 @@ export const CORE_PILLARS = [
   },
   {
     id: 'form',
-    number: '02',
     name: 'FORM',
     tagline: 'Stärke, Stabilität und Leistung',
     summary: 'Individuelles Performance-Coaching, Athletiktraining und Haltungskorrektur abgestimmt auf deine Ausgangslage.',
@@ -199,7 +90,6 @@ export const CORE_PILLARS = [
   },
   {
     id: 'recovery',
-    number: '03',
     name: 'RECOVERY',
     tagline: 'Regeneration für Körper & Geist',
     summary: 'Wissenschaftlich fundierte Recovery-Module (IHHT, Atemtraining, Beinkompression & Infrarot) für tiefes Wohlbefinden.',

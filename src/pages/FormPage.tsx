@@ -1,6 +1,5 @@
 import React from 'react';
 import { PillarType } from '../types';
-import { Dumbbell, Activity, Scale } from 'lucide-react';
 import { PageHero } from '../components/ui/PageHero';
 import { SectionLabel } from '../components/ui/SectionLabel';
 import { CtaBanner } from '../components/ui/CtaBanner';
@@ -18,8 +17,8 @@ export const FormPage: React.FC<FormPageProps> = ({ onOpenBooking }) => {
   return (
     <div className="page-section-gap page-shell max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 font-body">
       <PageHero
-        badge="SÄULE 02"
-        title="SÄULE 02 FORM – Stärke, Stabilität und Leistungsfähigkeit."
+        badge="KRAFT & ATHLETIK"
+        title="FORM – Stärke, Stabilität und Leistungsfähigkeit."
         description="Gezieltes Performance Coaching, funktionelles Krafttraining und Athletiktraining, exakt abgestimmt auf deine persönliche Ausgangslage und deinen Terminplan."
         imageSrc="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1600&auto=format&fit=crop"
         imageAlt="FORM - Kraft & Athletik Training"
@@ -39,15 +38,11 @@ export const FormPage: React.FC<FormPageProps> = ({ onOpenBooking }) => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { num: '01', title: 'Stärke', desc: 'Funktioneller Muskel- und Kraftaufbau zur dauerhaften Steigerung deines Grundumsatzes und deiner körperlichen Präsenz.', icon: Dumbbell },
-              { num: '02', title: 'Stabilität', desc: 'Gezieltes Rumpf- und Gelenktraining für eine aufrechte Haltung und Schmerzfreiheit im Sitz- oder Stehalltag.', icon: Scale },
-              { num: '03', title: 'Leistungsfähigkeit', desc: 'Ganzheitliche Athletik zur Verbesserung von Ausdauer, Beweglichkeit und körperlichen Belastungsreserven.', icon: Activity },
+              { title: 'Stärke', desc: 'Funktioneller Muskel- und Kraftaufbau zur dauerhaften Steigerung deines Grundumsatzes und deiner körperlichen Präsenz.' },
+              { title: 'Stabilität', desc: 'Gezieltes Rumpf- und Gelenktraining für eine aufrechte Haltung und Schmerzfreiheit im Sitz- oder Stehalltag.' },
+              { title: 'Leistungsfähigkeit', desc: 'Ganzheitliche Athletik zur Verbesserung von Ausdauer, Beweglichkeit und körperlichen Belastungsreserven.' },
             ].map((item) => (
-              <div key={item.num} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-all">
-                <div className="flex items-center justify-between text-accent">
-                  <item.icon className="w-6 h-6" />
-                  <span className="font-mono text-xs font-bold">{item.num}</span>
-                </div>
+              <div key={item.title} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-all">
                 <h3 className="font-display text-xl text-white font-normal uppercase">{item.title}</h3>
                 <p className="text-xs text-muted leading-relaxed">{item.desc}</p>
               </div>
@@ -96,7 +91,7 @@ export const FormPage: React.FC<FormPageProps> = ({ onOpenBooking }) => {
           <div className="max-w-2xl space-y-2">
             <SectionLabel>Bausteine</SectionLabel>
             <h2 className="font-display text-2xl sm:text-3xl text-white font-normal uppercase">
-              Vier Säulen des Kraftcoaching
+              Das Kraftcoaching im Überblick
             </h2>
           </div>
 

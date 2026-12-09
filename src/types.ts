@@ -1,4 +1,4 @@
-export type PageId = 'home' | 'flow' | 'form' | 'recovery' | 'pricing' | 'about' | 'team' | 'contact' | 'impressum' | 'datenschutz';
+export type PageId = 'home' | 'flow' | 'form' | 'recovery' | 'angebote' | 'about' | 'team' | 'contact' | 'impressum' | 'datenschutz';
 
 export interface NavItem {
   id: PageId;

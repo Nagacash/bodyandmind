@@ -71,10 +71,10 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ onOpenBooking }) => {
                 Erstgespräch vereinbaren
               </PrimaryButton>
               <Link
-                to="/mitgliedschaften"
+                to="/angebote"
                 className="w-full sm:w-auto px-7 py-3.5 rounded-none border border-[#222222] text-xs font-bold tracking-[0.2em] uppercase text-gray-300 hover:text-white hover:bg-[#1A1A1A] transition-all text-center inline-flex items-center justify-center active:scale-[0.98]"
               >
-                Mitgliedschaften ansehen
+                Angebote ansehen
               </Link>
             </div>
           </StaggerItem>
