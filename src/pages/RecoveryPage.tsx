@@ -1,6 +1,6 @@
 import React from 'react';
 import { PillarType } from '../types';
-import { RECOVERY_MODULES, STUDIO_INFO } from '../data/studioData';
+import { RECOVERY_MODULES, STUDIO_INFO, WINTER_OFFER } from '../data/studioData';
 import { Sparkles, Check, Info } from 'lucide-react';
 import { PageHero } from '../components/ui/PageHero';
 import { SectionLabel } from '../components/ui/SectionLabel';
@@ -31,7 +31,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
   return (
     <div className="page-section-gap page-shell max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 font-body">
       <PageHero
-        badge="SÄULE 03 · RECOVERY & ERHOLUNG"
+        badge="RECOVERY & ERHOLUNG"
         title="RECOVERY – Premium Erholung für Körper und Nervensystem."
         description="Premium Recovery und Erholung in Hamburg: wissenschaftlich fundierte Anwendungen zur Regeneration, Stressregulation und tiefen Erholung – ergänzend zu deinem Privattraining."
         imageSrc="/images/recovery3.webp"
@@ -64,6 +64,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
 
                 <div className="space-y-3">
                   <h3 className="font-display text-2xl text-white font-normal uppercase">{mod.title}</h3>
+                  <div className="font-display text-3xl text-accent tabular-nums">{WINTER_OFFER.recoveryPrice} €</div>
                   <div className="text-xs font-semibold text-accent">{mod.tagline}</div>
                   <p className="text-xs text-muted leading-relaxed">{mod.description}</p>
 
@@ -82,7 +83,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
                     onClick={() => onOpenBooking('RECOVERY', mod.title)}
                     className="w-full bg-[#0F0F0F] border border-[#222222] hover:bg-accent text-gray-200 hover:text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-all cursor-pointer active:scale-[0.98]"
                   >
-                    Anwendung Buchen / Anfragen
+                    Recovery buchen
                   </button>
                 </div>
               </div>
@@ -126,7 +127,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { step: 'SCHRITT 01', title: 'Basis wählen', desc: 'Starte mit deiner präferierten 1:1 Trainingseinheit (FLOW oder FORM).' },
-              { step: 'SCHRITT 02', title: 'Recovery dazu', desc: 'Ergänze dein Training mit modularen Recovery-Anwendungen (+70 € / Session).' },
+              { step: 'SCHRITT 02', title: 'Recovery dazu', desc: 'Recovery kann separat gebucht werden (70 €).' },
               { step: 'SCHRITT 03', title: 'Erholt durchstarten', desc: 'Verlasse das Studio voller Energie, mit freiem Kopf und entspanntem Körper.' },
             ].map((s, i) => (
               <div key={i} className="timeline-step p-6 bg-[#0F0F0F]/80 border border-[#222222] space-y-3">

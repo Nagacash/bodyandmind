@@ -54,15 +54,7 @@ export const PillarsSection: React.FC = () => (
 
                 {/* Content */}
                 <div className={`space-y-5 ${imageRight ? 'lg:[direction:ltr]' : ''}`}>
-                  <div className="flex items-center gap-4">
-                    <span
-                      className={`font-display text-5xl sm:text-6xl leading-none ${colors.watermarkClass} select-none tabular-nums`}
-                      aria-hidden="true"
-                    >
-                      {pillar.number}
-                    </span>
-                    <div className={`h-px flex-1 bg-[#222222] transition-colors ${colors.dividerHoverClass}`} />
-                  </div>
+                  <div className={`h-px w-full bg-[#222222] transition-colors ${colors.dividerHoverClass}`} />
 
                   <div className="space-y-3">
                     <h3 className="font-display text-3xl sm:text-4xl text-white font-normal uppercase tracking-tight">

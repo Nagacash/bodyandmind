@@ -275,10 +275,10 @@ export const ContactPage: React.FC = () => {
                   onChange={(e) => setFormData({ ...formData, interest: e.target.value })}
                   className="w-full bg-[#0F0F0F] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white focus:outline-none focus:border-accent"
                 >
-                  <option value="FLOW">Säule 01: FLOW (Boxen & Kickboxen)</option>
-                  <option value="FORM">Säule 02: FORM (Kraft & Athletik)</option>
-                  <option value="RECOVERY">Säule 03: Recovery (IHHT & Atemtraining)</option>
-                  <option value="SUMMER_SPECIAL">Summer Special Sommer-Aktion</option>
+                  <option value="FLOW">FLOW (Boxen & Kickboxen)</option>
+                  <option value="FORM">FORM (Kraft & Athletik)</option>
+                  <option value="RECOVERY">Recovery (IHHT & Atemtraining)</option>
+                  <option value="GENERAL">Winterangebot / Probetraining</option>
                   <option value="GENERAL">Ganzheitliches Erstgespräch</option>
                 </select>
               </div>

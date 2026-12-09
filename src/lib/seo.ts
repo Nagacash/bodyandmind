@@ -71,15 +71,15 @@ export const ROUTE_SEO: Record<string, PageSeo> = {
     keywords:
       'Recovery Hamburg, Erholung Training, Premium Recovery, Regeneration Hamburg, Stressregulation',
   },
-  '/mitgliedschaften': {
+  '/angebote': {
     title:
-      'Premium Privattraining Preise Hamburg | Mitgliedschaften – body & mind',
+      'Privattraining Angebote Preise Hamburg | Winterangebot – body & mind',
     description:
-      'Transparente Pakete für Premium Privattraining in Hamburg: Boxen, Kickboxen, Kraft und optionale Recovery-Module für Erholung – Preise inkl. MwSt.',
+      'Winterangebot für Premium Privattraining in Hamburg: 24 Einheiten Boxen/Kickboxen (FLOW) oder Kraft (FORM), Probetraining und Recovery Zirkel – Preise inkl. MwSt.',
     answerLead:
-      'Die Mitgliedschaften bei body & mind sind Premium-Privattraining-Pakete in Hamburg mit Boxen, Kickboxen oder Krafttraining und optionaler Recovery-Erholung — Preise inkl. MwSt.',
+      'Die Angebote bei body & mind sind Premium-Privattraining in Hamburg: 24 Einheiten FLOW (Boxen & Kickboxen) oder FORM (Kraft & Athletik) im Winterangebot, dazu Probetraining und Recovery Zirkel — Preise inkl. MwSt.',
     keywords:
-      'Privattraining Preise Hamburg, Premium Personal Training Pakete, Recovery Module Hamburg',
+      'Privattraining Preise Hamburg, Premium Personal Training Angebote, Recovery Zirkel Hamburg, Winterangebot Privattraining',
   },
   '/ueber-uns': {
     title:
@@ -104,7 +104,7 @@ export const ROUTE_SEO: Record<string, PageSeo> = {
     title:
       'Kontakt – Privattraining & Erstgespräch Hamburg | body & mind',
     description:
-      'Erstgespräch mit Natalie Zimmermann in Hamburg-Rotherbaum. Rothenbaumchaussee 156, 20149 Hamburg · 040 / 53790578 · info@nataliezimmermann.de',
+      'Erstgespräch mit Natalie Zimmermann in Hamburg-Rotherbaum. Rothenbaumchaussee 156, 20149 Hamburg · 040 / 53790578 · 0176 70416560 · bodyandmindhh@outlook.de',
     answerLead:
       'Kontaktiere body & mind per E-Mail, Telefon oder WhatsApp — Erstgespräch im Studio Rothenbaumchaussee 156, 20149 Hamburg.',
     keywords:
@@ -125,7 +125,7 @@ export const SITEMAP_PATHS = [
   '/flow',
   '/form',
   '/recovery',
-  '/mitgliedschaften',
+  '/angebote',
   '/ueber-uns',
   '/team',
   '/kontakt',

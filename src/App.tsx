@@ -20,8 +20,8 @@ const FormPage = lazy(() =>
 const RecoveryPage = lazy(() =>
   import('./pages/RecoveryPage').then((m) => ({ default: m.RecoveryPage }))
 );
-const PricingPage = lazy(() =>
-  import('./pages/PricingPage').then((m) => ({ default: m.PricingPage }))
+const AngebotePage = lazy(() =>
+  import('./pages/AngebotePage').then((m) => ({ default: m.AngebotePage }))
 );
 const AboutPage = lazy(() =>
   import('./pages/AboutPage').then((m) => ({ default: m.AboutPage }))
@@ -98,10 +98,11 @@ export default function App() {
               element={<RecoveryPage onOpenBooking={handleOpenBooking} />}
             />
             <Route
-              path="/mitgliedschaften"
-              element={<PricingPage onOpenBooking={handleOpenBooking} />}
+              path="/angebote"
+              element={<AngebotePage onOpenBooking={handleOpenBooking} />}
             />
-            <Route path="/pricing" element={<Navigate to="/mitgliedschaften" replace />} />
+            <Route path="/mitgliedschaften" element={<Navigate to="/angebote" replace />} />
+            <Route path="/pricing" element={<Navigate to="/angebote" replace />} />
             <Route
               path="/ueber-uns"
               element={<AboutPage onOpenBooking={handleOpenBooking} />}

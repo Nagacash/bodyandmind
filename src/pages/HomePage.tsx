@@ -1,6 +1,6 @@
 import React from 'react';
 import { PillarType } from '../types';
-import { SUMMER_SPECIAL, TESTIMONIALS } from '../data/studioData';
+import { TESTIMONIALS, WINTER_OFFER } from '../data/studioData';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { HomeHero } from '../components/HomeHero';
 import { PillarsSection } from '../components/PillarsSection';
@@ -35,62 +35,56 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking }) => {
           </section>
         </RevealOnScroll>
 
-        {/* Summer Special */}
+        {/* Winter Offer */}
         <RevealOnScroll>
           <section className="max-w-6xl mx-auto px-4 sm:px-6">
             <GlassPanel accent brandTrioTop className="relative p-8 sm:p-12 overflow-hidden">
               <div className="absolute top-0 right-0 bg-accent text-white text-[10px] font-bold uppercase tracking-widest px-6 py-2 rounded-bl-2xl flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>{SUMMER_SPECIAL.badge}</span>
+                <span>{WINTER_OFFER.title}</span>
               </div>
 
               <div className="max-w-3xl space-y-6">
                 <div className="space-y-2">
-                  <SectionLabel>Neukunden-Aktion ({SUMMER_SPECIAL.period})</SectionLabel>
+                  <SectionLabel>Gültig {WINTER_OFFER.period}</SectionLabel>
                   <h2 className="font-display text-2xl sm:text-3xl text-white font-normal uppercase">
-                    {SUMMER_SPECIAL.title}
+                    {WINTER_OFFER.headline}
                   </h2>
-                  <p className="text-sm text-muted">
-                    Sichere dir zum Sommerstart unser exklusives Kennenlern-Paket im geschützten Setting an der Rothenbaumchaussee.
-                  </p>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
-                  {SUMMER_SPECIAL.options.map((opt, optIdx) => (
+                  {WINTER_OFFER.packages.map((pkg) => (
                     <div
-                      key={opt.id}
-                      className={`p-6 bg-[#0F0F0F]/80 border border-[#222222] transition-all space-y-4 flex flex-col justify-between border-l-2 ${
-                        optIdx === 0
-                          ? 'border-l-brand-cyan/55 hover:border-brand-cyan/70'
-                          : 'border-l-brand-red/55 hover:border-brand-red/70'
-                      }`}
+                      key={pkg.id}
+                      className="p-6 bg-[#0F0F0F]/80 border border-[#222222] space-y-4 flex flex-col justify-between"
                     >
                       <div className="space-y-3">
                         <h3 className="font-display text-lg text-white font-normal uppercase">
-                          {opt.name}
+                          {pkg.name} · {pkg.units} Einheiten
                         </h3>
-                        <div className="flex items-baseline gap-2">
-                          <span className="font-display text-3xl font-bold text-accent tabular-nums">
-                            {opt.price} €
-                          </span>
-                          {opt.originalPrice && (
-                            <span className="text-sm text-[#666] line-through tabular-nums">
-                              {opt.originalPrice} €
-                            </span>
-                          )}
+                        <div className="font-display text-3xl font-bold text-accent tabular-nums">
+                          {pkg.total.toLocaleString('de-DE')} €
                         </div>
-                        <p className="text-xs text-muted leading-relaxed">{opt.description}</p>
+                        <p className="text-xs text-muted">{pkg.pricePerUnit} € pro Einheit</p>
                       </div>
                       <button
-                        onClick={() => onOpenBooking(opt.id as PillarType, opt.name)}
-                        className="w-full bg-[#1A1A1A] hover:bg-accent text-white hover:text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 border border-[#222222] active:scale-[0.98]"
+                        onClick={() => onOpenBooking(pkg.pillar, `${pkg.name} Winterangebot`)}
+                        className="w-full bg-[#1A1A1A] hover:bg-accent text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 border border-[#222222] active:scale-[0.98]"
                       >
-                        <span>Sommer-Aktion anfragen</span>
+                        <span>Winterangebot anfragen</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </button>
                     </div>
                   ))}
                 </div>
+
+                <button
+                  onClick={() => onOpenBooking('GENERAL', 'Probetraining')}
+                  className="text-xs font-bold uppercase tracking-wider text-accent hover:text-white transition-colors flex items-center gap-2"
+                >
+                  <span>Jetzt Probetraining sichern ({WINTER_OFFER.trialPrice} €)</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
               </div>
             </GlassPanel>
           </section>
