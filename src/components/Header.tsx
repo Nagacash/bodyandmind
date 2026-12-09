@@ -124,7 +124,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          className="fixed inset-0 z-50 glass-panel bg-[#0F0F0F]/95 flex flex-col justify-between p-6 pb-[calc(1.5rem+env(safe-area-inset-bottom))] md:hidden overscroll-contain"
+          className="fixed inset-0 z-50 bg-[#0F0F0F] flex flex-col justify-between p-6 pb-[calc(1.5rem+env(safe-area-inset-bottom))] md:hidden overscroll-contain"
         >
           <div>
             <div className="flex items-center justify-between pb-6 border-b border-white/10">
