@@ -66,6 +66,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking }) => {
                           {pkg.total.toLocaleString('de-DE')} €
                         </div>
                         <p className="text-xs text-muted">{pkg.pricePerUnit} € pro Einheit</p>
+                        <ul className="space-y-1.5 text-xs text-muted">
+                          {WINTER_OFFER.tiers.map((t) => (
+                            <li key={t.units} className="flex justify-between gap-2">
+                              <span>{t.units} Einheiten</span>
+                              <span className="font-mono text-white tabular-nums">{t[pkg.pillar].toLocaleString('de-DE')} €</span>
+                            </li>
+                          ))}
+                        </ul>
                       </div>
                       <button
                         onClick={() => onOpenBooking(pkg.pillar, `${pkg.name} Winterangebot`)}
