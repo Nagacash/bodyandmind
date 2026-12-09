@@ -80,9 +80,15 @@ export const AngebotePage: React.FC<AngebotePageProps> = ({ onOpenBooking }) => 
                     <div className="text-xs text-muted">{pkg.pricePerUnit} € pro Einheit</div>
                   </div>
                   <ul className="space-y-2.5 pt-2 text-xs text-muted">
-                    <li className="flex items-start gap-2">
-                      <Check className="w-3.5 h-3.5 text-accent shrink-0 mt-0.5" />
-                      <span>{pkg.units} 1:1 {pkg.name} Einheiten</span>
+                    {WINTER_OFFER.tiers.map((t) => (
+                      <li key={t.units} className="flex items-start justify-between gap-2">
+                        <span>{t.units} Einheiten</span>
+                        <span className="font-mono text-white tabular-nums">{t[pkg.pillar].toLocaleString('de-DE')} €</span>
+                      </li>
+                    ))}
+                    <li className="flex items-start justify-between gap-2">
+                      <span>{pkg.units} Einheiten</span>
+                      <span className="font-mono text-white tabular-nums">{pkg.total.toLocaleString('de-DE')} €</span>
                     </li>
                   </ul>
                 </div>
