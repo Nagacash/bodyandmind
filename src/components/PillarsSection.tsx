@@ -47,7 +47,7 @@ export const PillarsSection: React.FC = () => (
                     alt={pillar.name}
                     label={`FOTO PLATZHALTER: ${pillar.name}`}
                     aspectRatio="4/3"
-                    showBadge={pillar.id === 'form'}
+                    showBadge={false}
                     className={`transition-all duration-500 ${colors.borderHoverClass}`}
                   />
                 </div>
