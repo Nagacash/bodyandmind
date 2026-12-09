@@ -37,6 +37,12 @@ export const WINTER_OFFER = {
     { id: 'WINTER_FLOW', pillar: 'FLOW' as const, name: 'FLOW', units: 24, pricePerUnit: 110, total: 2640 },
     { id: 'WINTER_FORM', pillar: 'FORM' as const, name: 'FORM', units: 24, pricePerUnit: 120, total: 2880 },
   ],
+  /** Gesamtpreise für kürzere Staffeln (24 Einheiten: siehe packages) */
+  tiers: [
+    { units: 4, FLOW: 520, FORM: 560 },
+    { units: 8, FLOW: 960, FORM: 1040 },
+    { units: 16, FLOW: 1760, FORM: 1920 },
+  ] as { units: number; FLOW: number; FORM: number }[],
   trialPrice: 60,
   recoveryPrice: 70,
 };
