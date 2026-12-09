@@ -1,5 +1,6 @@
 import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { MotionConfig } from 'motion/react';
 import { PillarType } from './types';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -68,6 +69,7 @@ export default function App() {
   };
 
   return (
+    <MotionConfig reducedMotion="user">
     <BrowserRouter>
       <ScrollToTop />
       <PageMeta />
@@ -147,5 +149,6 @@ export default function App() {
         />
       </div>
     </BrowserRouter>
+    </MotionConfig>
   );
 }

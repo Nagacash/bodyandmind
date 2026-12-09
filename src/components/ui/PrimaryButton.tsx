@@ -24,7 +24,7 @@ export const PrimaryButton: React.FC<PrimaryButtonProps> = ({
   showArrow = false,
 }) => {
   const baseClasses =
-    'inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 min-h-[44px] rounded-none text-xs sm:text-xs font-bold uppercase tracking-[0.15em] sm:tracking-[0.2em] transition-all cursor-pointer group active:scale-[0.98]';
+    'inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 min-h-[44px] rounded-none text-xs sm:text-xs font-bold uppercase tracking-[0.15em] sm:tracking-[0.2em] transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer group active:scale-[0.98]';
 
   const variantClasses =
     variant === 'solid'

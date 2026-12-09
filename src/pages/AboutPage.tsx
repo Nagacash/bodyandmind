@@ -89,7 +89,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
               <div key={item.title} className="flex-1 p-6 sm:p-8 space-y-3">
                 <item.icon className="w-5 h-5 text-accent" />
                 <h3 className="font-display text-lg text-white font-normal uppercase">{item.title}</h3>
-                <p className="text-xs text-muted leading-relaxed">{item.desc}</p>
+                <p className="text-sm text-muted leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -107,7 +107,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
             {BRAND_VALUES.map((val, i) => (
-              <div key={i} className="p-8 glass-panel space-y-3 hover:border-accent/30 transition-all">
+              <div key={i} className="p-8 glass-panel space-y-3 hover:border-accent/30 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <div className="text-xs font-mono font-bold text-accent">0{i + 1}</div>
                 <h3 className="font-display text-xl text-white font-normal uppercase">{val.title}</h3>
                 <p className="text-sm text-muted leading-relaxed">{val.desc}</p>

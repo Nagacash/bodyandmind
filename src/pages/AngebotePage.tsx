@@ -97,7 +97,7 @@ export const AngebotePage: React.FC<AngebotePageProps> = ({ onOpenBooking }) => 
                     onClick={() =>
                       onOpenBooking(pkg.pillar, `${pkg.name} Winterangebot`, `${pkg.name} Winterangebot: ${pkg.units} Einheiten = ${pkg.total} €`)
                     }
-                    className="w-full bg-accent hover:bg-accent-hover text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-all cursor-pointer active:scale-[0.98] flex items-center justify-center gap-2"
+                    className="w-full bg-accent hover:bg-accent-hover text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer active:scale-[0.98] flex items-center justify-center gap-2"
                   >
                     <span>Winterangebot anfragen</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -106,7 +106,7 @@ export const AngebotePage: React.FC<AngebotePageProps> = ({ onOpenBooking }) => 
               </div>
             ))}
           </div>
-          <p className="text-xs text-muted">Der Ernährungsplan ist ab dem 8-Wochen-Programm bereits enthalten.</p>
+          <p className="text-sm text-muted">Der Ernährungsplan ist ab dem 8-Wochen-Programm bereits enthalten.</p>
         </section>
       </RevealOnScroll>
 
@@ -127,7 +127,7 @@ export const AngebotePage: React.FC<AngebotePageProps> = ({ onOpenBooking }) => 
               </div>
               <button
                 onClick={() => onOpenBooking('GENERAL', 'Probetraining')}
-                className="w-full bg-[#0F0F0F] border border-[#222222] hover:bg-accent text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-all cursor-pointer active:scale-[0.98]"
+                className="w-full bg-[#0F0F0F] border border-[#222222] hover:bg-accent text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer active:scale-[0.98]"
               >
                 Probetraining sichern
               </button>
@@ -139,7 +139,7 @@ export const AngebotePage: React.FC<AngebotePageProps> = ({ onOpenBooking }) => 
               </div>
               <button
                 onClick={() => onOpenBooking('RECOVERY', 'Recovery Zirkel')}
-                className="w-full bg-[#0F0F0F] border border-[#222222] hover:bg-accent text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-all cursor-pointer active:scale-[0.98]"
+                className="w-full bg-[#0F0F0F] border border-[#222222] hover:bg-accent text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer active:scale-[0.98]"
               >
                 Recovery buchen
               </button>

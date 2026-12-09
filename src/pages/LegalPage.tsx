@@ -50,14 +50,14 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
 
             <div>
               <h2 className="text-base font-bold text-white uppercase mb-2">Preisangabenverordnung (PAngV)</h2>
-              <p className="text-xs text-muted italic">
+              <p className="text-sm text-muted italic">
                 {STUDIO_INFO.pAngvTaxNote}
               </p>
             </div>
 
             <div>
               <h2 className="text-base font-bold text-white uppercase mb-2">Verbraucherstreitbeilegung</h2>
-              <p className="text-xs text-muted">
+              <p className="text-sm text-muted">
                 Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
               </p>
             </div>

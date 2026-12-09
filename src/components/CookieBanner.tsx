@@ -55,45 +55,45 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
   };
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 p-4 sm:p-6 bg-[#0F0F0F]/95 backdrop-blur-xl border-t border-[#222222] shadow-2xl animate-in slide-in-from-bottom duration-300 font-body">
+    <div className="fixed inset-x-0 bottom-0 z-50 p-3 sm:p-4 max-h-[60dvh] overflow-y-auto bg-[#0F0F0F]/95 backdrop-blur-xl border-t border-[#222222] shadow-2xl animate-in slide-in-from-bottom duration-300 font-body">
       <div className="max-w-5xl mx-auto">
         {!showDetails ? (
-          <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3 lg:gap-6">
             <div className="flex items-start gap-3.5 max-w-3xl">
               <Shield className="w-5 h-5 text-accent shrink-0 mt-0.5" />
               <div className="space-y-1">
-                <h3 className="text-sm font-semibold text-white">
+                <h3 className="text-sm font-semibold text-white font-body">
                   Privatsphäre & Datenschutz (DSGVO)
                 </h3>
-                <p className="text-xs text-muted leading-relaxed">
+                <p className="text-xs sm:text-sm text-muted leading-snug sm:leading-relaxed">
                   Wir nutzen essentielle Technologien zur Bereitstellung unserer Webseite. Nicht-essenzielle Tracking- oder Analyse-Cookies werden erst nach deiner ausdrücklichen Einwilligung geladen.
                 </p>
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2.5 w-full lg:w-auto shrink-0">
+            <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.3fr)] sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5 w-full lg:w-auto shrink-0">
               <button
                 onClick={() => setShowDetails(true)}
-                className="px-3.5 py-2 rounded-none border border-[#222222] text-xs font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all"
+                className="min-w-0 px-2 sm:px-3.5 py-2.5 sm:py-2 rounded-none border border-[#222222] text-xs leading-tight font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
               >
                 Einstellungen
               </button>
               <button
                 onClick={handleAcceptEssential}
-                className="px-4 py-2 rounded-none border border-accent/40 text-xs font-semibold text-accent hover:bg-accent/10 transition-all"
+                className="min-w-0 px-2 sm:px-4 py-2.5 sm:py-2 rounded-none border border-accent/40 text-xs leading-tight font-semibold text-accent hover:bg-accent/10 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
               >
                 Nur Essenzielle
               </button>
               <button
                 onClick={handleAcceptAll}
-                className="px-5 py-2 rounded-none bg-accent hover:bg-accent-hover text-white text-xs font-bold uppercase tracking-wider transition-all cursor-pointer"
+                className="min-w-0 px-2 sm:px-5 py-2.5 sm:py-2 rounded-none bg-accent hover:bg-accent-hover text-white text-xs leading-tight font-bold uppercase tracking-normal sm:tracking-wider transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer"
               >
                 Alle akzeptieren
               </button>
             </div>
           </div>
         ) : (
-          <div className="space-y-6">
+          <div className="space-y-4 sm:space-y-6">
             <div className="flex items-center justify-between pb-3 border-b border-[#222222]">
               <h3 className="text-base font-display font-normal text-white uppercase flex items-center gap-2">
                 <Settings className="w-4 h-4 text-accent" />
@@ -117,7 +117,7 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
                     Immer Aktiv
                   </span>
                 </div>
-                <p className="text-xs text-muted">
+                <p className="text-sm text-muted">
                   Erforderlich für Grundfunktionen der Webseite (Navigation, Formular-Übermittlung, Cookie-Präferenz).
                 </p>
               </div>
@@ -134,7 +134,7 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
                     className="rounded-none border-[#222222] bg-[#151515] text-accent focus:ring-accent"
                   />
                 </div>
-                <p className="text-xs text-muted">
+                <p className="text-sm text-muted">
                   Hilft uns, die Nutzung der Webseite anonymisiert zu verstehen und zu optimieren.
                 </p>
               </div>
@@ -151,7 +151,7 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
                     className="rounded-none border-[#222222] bg-[#151515] text-accent focus:ring-accent"
                   />
                 </div>
-                <p className="text-xs text-muted">
+                <p className="text-sm text-muted">
                   Ermöglicht das Laden externer Karteninhalte (Google Maps) erst nach Freigabe.
                 </p>
               </div>

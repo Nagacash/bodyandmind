@@ -49,7 +49,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 pt-[env(safe-area-inset-top,0px)] ${headerClasses}`}
+        className={`fixed top-0 left-0 right-0 z-40 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 pt-[env(safe-area-inset-top,0px)] ${headerClasses}`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
@@ -68,7 +68,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
                   to={item.path}
                   id={`nav-item-${item.id}`}
                   className={({ isActive }) =>
-                    `px-3 py-2 text-xs uppercase tracking-widest font-medium transition-all relative ${
+                    `px-3 py-2 text-xs uppercase tracking-widest font-medium transition-[background-color,border-color,color,box-shadow,transform,opacity] relative ${
                       isActive
                         ? 'text-accent'
                         : 'text-gray-300 hover:text-white hover:bg-white/5'
@@ -91,7 +91,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
               <button
                 onClick={onOpenBooking}
                 id="header-cta-button"
-                className="bg-accent hover:bg-accent-hover text-white px-4 lg:px-5 py-2.5 min-h-[44px] rounded-none text-xs font-bold tracking-wider uppercase transition-all shadow-md hover:shadow-lg flex items-center gap-2 group cursor-pointer active:scale-[0.98]"
+                className="bg-accent hover:bg-accent-hover text-white px-4 lg:px-5 py-2.5 min-h-[44px] rounded-none text-xs font-bold tracking-wider uppercase transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-md hover:shadow-lg flex items-center gap-2 group cursor-pointer active:scale-[0.98]"
               >
                 <span className="lg:hidden">Erstgespräch</span>
                 <span className="hidden lg:inline">Erstgespräch vereinbaren</span>
@@ -124,7 +124,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          className="fixed inset-0 z-50 glass-panel bg-[#0F0F0F]/95 flex flex-col justify-between p-6 pb-[calc(1.5rem+env(safe-area-inset-bottom))] md:hidden overscroll-contain"
+          className="fixed inset-0 z-50 bg-[#0F0F0F] flex flex-col justify-between p-6 pb-[calc(1.5rem+env(safe-area-inset-bottom))] md:hidden overscroll-contain"
         >
           <div>
             <div className="flex items-center justify-between pb-6 border-b border-white/10">

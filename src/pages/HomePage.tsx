@@ -65,7 +65,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking }) => {
                         <div className="font-display text-3xl font-bold text-accent tabular-nums">
                           {pkg.total.toLocaleString('de-DE')} €
                         </div>
-                        <p className="text-xs text-muted">{pkg.pricePerUnit} € pro Einheit</p>
+                        <p className="text-sm text-muted">{pkg.pricePerUnit} € pro Einheit</p>
                         <ul className="space-y-1.5 text-xs text-muted">
                           {WINTER_OFFER.tiers.map((t) => (
                             <li key={t.units} className="flex justify-between gap-2">
@@ -77,7 +77,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking }) => {
                       </div>
                       <button
                         onClick={() => onOpenBooking(pkg.pillar, `${pkg.name} Winterangebot`)}
-                        className="w-full bg-[#1A1A1A] hover:bg-accent text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 border border-[#222222] active:scale-[0.98]"
+                        className="w-full bg-[#1A1A1A] hover:bg-accent text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-[background-color,border-color,color,box-shadow,transform,opacity] flex items-center justify-center gap-2 border border-[#222222] active:scale-[0.98]"
                       >
                         <span>Winterangebot anfragen</span>
                         <ArrowRight className="w-3.5 h-3.5" />
@@ -153,14 +153,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking }) => {
                 return (
                 <div
                   key={idx}
-                  className={`p-6 glass-panel space-y-4 flex flex-col justify-between hover:border-accent/30 transition-all ${topBorder}`}
+                  className={`p-6 glass-panel space-y-4 flex flex-col justify-between hover:border-accent/30 transition-[background-color,border-color,color,box-shadow,transform,opacity] ${topBorder}`}
                 >
                   <p className="text-xs sm:text-sm text-muted italic leading-relaxed font-body">
                     &ldquo;{item.quote}&rdquo;
                   </p>
                   <div className="pt-4 border-t border-white/10 space-y-0.5">
                     <div className="text-xs font-bold text-white uppercase">{item.author}</div>
-                    <div className="text-[11px] text-accent">{item.role}</div>
+                    <div className="text-xs text-accent">{item.role}</div>
                     <div className="text-[10px] text-muted">{item.location}</div>
                   </div>
                 </div>
