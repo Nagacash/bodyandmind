@@ -51,9 +51,9 @@ export const FlowPage: React.FC<FlowPageProps> = ({ onOpenBooking }) => {
               { title: 'Energie freisetzen', desc: 'Dynamische Bewegungsabläufe kurbeln das Herz-Kreislauf-System an und bringen frische Vitalität in deinen Körper.' },
               { title: 'Fokus & Präsenz', desc: 'Kombinationen erfordern 100% Aufmerksamkeit im Hier und Jetzt. Gedanken an Arbeit verschwinden augenblicklich.' },
             ].map((item) => (
-              <div key={item.title} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-all">
+              <div key={item.title} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <h3 className="font-display text-xl text-white font-normal uppercase">{item.title}</h3>
-                <p className="text-xs text-muted leading-relaxed">{item.desc}</p>
+                <p className="text-sm text-muted leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -89,7 +89,7 @@ export const FlowPage: React.FC<FlowPageProps> = ({ onOpenBooking }) => {
             <h2 className="font-display text-2xl sm:text-3xl text-white font-normal uppercase">
               Was FLOW bei dir bewirkt
             </h2>
-            <p className="text-xs text-muted">Im geschützten Rahmen unseres Studios an der Rothenbaumchaussee.</p>
+            <p className="text-sm text-muted">Im geschützten Rahmen unseres Studios an der Rothenbaumchaussee.</p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -103,7 +103,7 @@ export const FlowPage: React.FC<FlowPageProps> = ({ onOpenBooking }) => {
             ].map((benefit, i) => (
               <div key={i} className="benefit-strip py-3">
                 <h4 className="text-xs font-bold text-white mb-0.5">{benefit.title}</h4>
-                <p className="text-[11px] text-muted">{benefit.desc}</p>
+                <p className="text-xs text-muted">{benefit.desc}</p>
               </div>
             ))}
           </div>
@@ -132,9 +132,9 @@ export const FlowPage: React.FC<FlowPageProps> = ({ onOpenBooking }) => {
                 items: ['Ganzheitliche Aktivierung der großen Muskelgruppen', 'Förderung der Flexibilität & Hüftmobilität', 'Abwechslungsreicher Bewegungsfluss'],
               },
             ].map((method) => (
-              <div key={method.title} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-all">
+              <div key={method.title} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <h3 className="font-display text-2xl text-white font-normal uppercase">{method.title}</h3>
-                <p className="text-xs text-muted leading-relaxed">{method.desc}</p>
+                <p className="text-sm text-muted leading-relaxed">{method.desc}</p>
                 <ul className="text-xs text-muted space-y-1.5 pt-2">
                   {method.items.map((item) => (
                     <li key={item}>• {item}</li>

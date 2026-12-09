@@ -65,7 +65,7 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
                 <h3 className="text-sm font-semibold text-white">
                   Privatsphäre & Datenschutz (DSGVO)
                 </h3>
-                <p className="text-xs text-muted leading-relaxed">
+                <p className="text-sm text-muted leading-relaxed">
                   Wir nutzen essentielle Technologien zur Bereitstellung unserer Webseite. Nicht-essenzielle Tracking- oder Analyse-Cookies werden erst nach deiner ausdrücklichen Einwilligung geladen.
                 </p>
               </div>
@@ -74,19 +74,19 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
             <div className="flex flex-wrap items-center gap-2.5 w-full lg:w-auto shrink-0">
               <button
                 onClick={() => setShowDetails(true)}
-                className="px-3.5 py-2 rounded-none border border-[#222222] text-xs font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-all"
+                className="px-3.5 py-2 rounded-none border border-[#222222] text-xs font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
               >
                 Einstellungen
               </button>
               <button
                 onClick={handleAcceptEssential}
-                className="px-4 py-2 rounded-none border border-accent/40 text-xs font-semibold text-accent hover:bg-accent/10 transition-all"
+                className="px-4 py-2 rounded-none border border-accent/40 text-xs font-semibold text-accent hover:bg-accent/10 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
               >
                 Nur Essenzielle
               </button>
               <button
                 onClick={handleAcceptAll}
-                className="px-5 py-2 rounded-none bg-accent hover:bg-accent-hover text-white text-xs font-bold uppercase tracking-wider transition-all cursor-pointer"
+                className="px-5 py-2 rounded-none bg-accent hover:bg-accent-hover text-white text-xs font-bold uppercase tracking-wider transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer"
               >
                 Alle akzeptieren
               </button>
@@ -117,7 +117,7 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
                     Immer Aktiv
                   </span>
                 </div>
-                <p className="text-xs text-muted">
+                <p className="text-sm text-muted">
                   Erforderlich für Grundfunktionen der Webseite (Navigation, Formular-Übermittlung, Cookie-Präferenz).
                 </p>
               </div>
@@ -134,7 +134,7 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
                     className="rounded-none border-[#222222] bg-[#151515] text-accent focus:ring-accent"
                   />
                 </div>
-                <p className="text-xs text-muted">
+                <p className="text-sm text-muted">
                   Hilft uns, die Nutzung der Webseite anonymisiert zu verstehen und zu optimieren.
                 </p>
               </div>
@@ -151,7 +151,7 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({
                     className="rounded-none border-[#222222] bg-[#151515] text-accent focus:ring-accent"
                   />
                 </div>
-                <p className="text-xs text-muted">
+                <p className="text-sm text-muted">
                   Ermöglicht das Laden externer Karteninhalte (Google Maps) erst nach Freigabe.
                 </p>
               </div>

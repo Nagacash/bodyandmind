@@ -54,7 +54,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
             {RECOVERY_MODULES.map((mod) => (
               <div
                 key={mod.id}
-                className="p-8 glass-panel hover:border-accent/30 transition-all space-y-6 relative overflow-hidden flex flex-col justify-between"
+                className="p-8 glass-panel hover:border-accent/30 transition-[background-color,border-color,color,box-shadow,transform,opacity] space-y-6 relative overflow-hidden flex flex-col justify-between"
               >
                 {mod.isNew && (
                   <div className="absolute top-4 right-4 bg-accent text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 flex items-center gap-1">
@@ -66,7 +66,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
                   <h3 className="font-display text-2xl text-white font-normal uppercase">{mod.title}</h3>
                   <div className="font-display text-3xl text-accent tabular-nums">{WINTER_OFFER.recoveryPrice} €</div>
                   <div className="text-xs font-semibold text-accent">{mod.tagline}</div>
-                  <p className="text-xs text-muted leading-relaxed">{mod.description}</p>
+                  <p className="text-sm text-muted leading-relaxed">{mod.description}</p>
 
                   <div className="pt-3 space-y-1.5">
                     {mod.benefits.map((b, i) => (
@@ -81,7 +81,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
                 <div className="pt-4 border-t border-white/10">
                   <button
                     onClick={() => onOpenBooking('RECOVERY', mod.title)}
-                    className="w-full bg-[#0F0F0F] border border-[#222222] hover:bg-accent text-gray-200 hover:text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-all cursor-pointer active:scale-[0.98]"
+                    className="w-full bg-[#0F0F0F] border border-[#222222] hover:bg-accent text-gray-200 hover:text-white py-3 rounded-none text-xs font-bold uppercase tracking-wider transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer active:scale-[0.98]"
                   >
                     Recovery buchen
                   </button>
@@ -133,7 +133,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
               <div key={i} className="timeline-step p-6 bg-[#0F0F0F]/80 border border-[#222222] space-y-3">
                 <div className="font-mono text-xs font-bold text-accent">{s.step}</div>
                 <h3 className="font-display text-lg text-white font-normal uppercase">{s.title}</h3>
-                <p className="text-xs text-muted leading-relaxed">{s.desc}</p>
+                <p className="text-sm text-muted leading-relaxed">{s.desc}</p>
               </div>
             ))}
           </div>
@@ -148,7 +148,7 @@ export const RecoveryPage: React.FC<RecoveryPageProps> = ({ onOpenBooking }) => 
               Gesamtes Recovery-Portfolio im Studio
             </h3>
           </div>
-          <p className="text-xs text-muted leading-relaxed">
+          <p className="text-sm text-muted leading-relaxed">
             Unser Studio ist mit moderner Technologie ausgestattet: IHHT-Höhentraining, Atemtraining, Mentales Coaching, Nervensystem-Regulation, Vieva Body-Scans zur Vitalstoffanalyse, pneumatische Beinkompression, individuelle Supplementierungsempfehlungen und Infrarot-Recovery mit Massagesessel-Integration.
           </p>
         </GlassPanel>

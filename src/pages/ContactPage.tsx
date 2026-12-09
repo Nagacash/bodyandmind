@@ -106,7 +106,7 @@ export const ContactPage: React.FC = () => {
               <div key={s.step} className="timeline-step p-6 bg-[#0F0F0F]/80 border border-[#222222] space-y-3">
                 <div className="font-mono text-xs font-bold text-accent">SCHRITT {s.step}</div>
                 <h3 className="font-display text-lg text-white font-normal uppercase">{s.title}</h3>
-                <p className="text-xs text-muted leading-relaxed">{s.desc}</p>
+                <p className="text-sm text-muted leading-relaxed">{s.desc}</p>
               </div>
             ))}
           </div>
@@ -120,7 +120,7 @@ export const ContactPage: React.FC = () => {
               <h2 className="font-display text-2xl text-white font-normal uppercase">
                 Studio Rothenbaum
               </h2>
-              <p className="text-xs text-muted">
+              <p className="text-sm text-muted">
                 Rothenbaumchaussee 156, 20149 Hamburg
               </p>
             </div>
@@ -131,7 +131,7 @@ export const ContactPage: React.FC = () => {
                 <div>
                   <span className="font-semibold text-white block mb-0.5">Adresse</span>
                   <span>{STUDIO_INFO.locationName}, {STUDIO_INFO.cityPostal}</span>
-                  <span className="block text-[11px] text-muted mt-1">Zentrale Lage im Stadtteil Rotherbaum, gute ÖPNV- & PKW-Anbindung.</span>
+                  <span className="block text-xs text-muted mt-1">Zentrale Lage im Stadtteil Rotherbaum, gute ÖPNV- & PKW-Anbindung.</span>
                 </div>
               </div>
 
@@ -173,12 +173,12 @@ export const ContactPage: React.FC = () => {
 
             {!mapConsent ? (
               <div className="space-y-3 py-2">
-                <p className="text-[11px] text-muted max-w-xs mx-auto">
+                <p className="text-xs text-muted max-w-xs mx-auto">
                   Zum Laden der interaktiven Google Maps Karte ist deine aktive Zustimmung erforderlich. Dabei werden Daten an Google übermittelt.
                 </p>
                 <button
                   onClick={handleLoadMap}
-                  className="px-5 py-2.5 rounded-none bg-accent/20 hover:bg-accent border border-accent text-accent hover:text-white text-xs font-bold transition-all cursor-pointer active:scale-[0.98]"
+                  className="px-5 py-2.5 rounded-none bg-accent/20 hover:bg-accent border border-accent text-accent hover:text-white text-xs font-bold transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer active:scale-[0.98]"
                 >
                   Karte jetzt laden
                 </button>
@@ -202,7 +202,7 @@ export const ContactPage: React.FC = () => {
             <h2 className="font-display text-2xl text-white font-normal uppercase">
               Erstgespräch Anfragen
             </h2>
-            <p className="text-xs text-muted mt-1">
+            <p className="text-sm text-muted mt-1">
               Fülle die Felder aus und wähle E-Mail oder WhatsApp — wir melden uns persönlich bei dir.
             </p>
           </div>
@@ -213,7 +213,7 @@ export const ContactPage: React.FC = () => {
               <h3 className="font-display text-xl font-normal text-white uppercase">
                 Vielen Dank, {formData.name}!
               </h3>
-              <p className="text-xs text-muted">
+              <p className="text-sm text-muted">
                 {sentVia === 'whatsapp'
                   ? 'WhatsApp sollte sich geöffnet haben — sende die Nachricht ab, damit wir sie erhalten.'
                   : 'Dein E-Mail-Programm sollte sich geöffnet haben — sende die Nachricht ab, damit wir sie erhalten.'}
@@ -248,7 +248,7 @@ export const ContactPage: React.FC = () => {
                     placeholder="Dein Name"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full bg-[#0F0F0F] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-accent"
+                    className="w-full bg-[#0F0F0F] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-[#8A8A8A] focus:outline-none focus:border-accent"
                   />
                 </div>
                 <div className="space-y-2">
@@ -261,7 +261,7 @@ export const ContactPage: React.FC = () => {
                     placeholder="deine@email.de"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="w-full bg-[#0F0F0F] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-accent"
+                    className="w-full bg-[#0F0F0F] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-[#8A8A8A] focus:outline-none focus:border-accent"
                   />
                 </div>
               </div>
@@ -292,7 +292,7 @@ export const ContactPage: React.FC = () => {
                   placeholder="Deine Ziele, Fragen oder Wunschzeiten..."
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  className="w-full bg-[#0F0F0F] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-accent resize-none"
+                  className="w-full bg-[#0F0F0F] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-[#8A8A8A] focus:outline-none focus:border-accent resize-none"
                 />
               </div>
 
@@ -319,7 +319,7 @@ export const ContactPage: React.FC = () => {
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
                 <button
                   type="submit"
-                  className="flex-1 min-h-[44px] bg-accent hover:bg-accent-hover text-white py-3.5 rounded-none font-bold uppercase tracking-wider text-xs transition-all flex items-center justify-center gap-2 cursor-pointer active:scale-[0.98]"
+                  className="flex-1 min-h-[44px] bg-accent hover:bg-accent-hover text-white py-3.5 rounded-none font-bold uppercase tracking-wider text-xs transition-[background-color,border-color,color,box-shadow,transform,opacity] flex items-center justify-center gap-2 cursor-pointer active:scale-[0.98]"
                 >
                   <Mail className="w-4 h-4" />
                   <span>Per E-Mail senden</span>
@@ -327,7 +327,7 @@ export const ContactPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => handleSend('whatsapp')}
-                  className="flex-1 min-h-[44px] bg-[#151515] hover:bg-[#1a1a1a] border border-[#222222] hover:border-accent/50 text-white py-3.5 rounded-none font-bold uppercase tracking-wider text-xs transition-all flex items-center justify-center gap-2 cursor-pointer active:scale-[0.98]"
+                  className="flex-1 min-h-[44px] bg-[#151515] hover:bg-[#1a1a1a] border border-[#222222] hover:border-accent/50 text-white py-3.5 rounded-none font-bold uppercase tracking-wider text-xs transition-[background-color,border-color,color,box-shadow,transform,opacity] flex items-center justify-center gap-2 cursor-pointer active:scale-[0.98]"
                 >
                   <MessageCircle className="w-4 h-4 text-accent" />
                   <span>Per WhatsApp</span>

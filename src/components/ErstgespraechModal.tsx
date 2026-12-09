@@ -209,7 +209,7 @@ export const ErstgespraechModal: React.FC<ErstgespraechModalProps> = ({
                       key={p.id}
                       type="button"
                       onClick={() => setFormData({ ...formData, pillar: p.id as PillarType })}
-                      className={`min-h-[44px] py-2.5 px-3 rounded-none text-xs font-medium border transition-all text-center ${
+                      className={`min-h-[44px] py-2.5 px-3 rounded-none text-xs font-medium border transition-[background-color,border-color,color,box-shadow,transform,opacity] text-center ${
                         formData.pillar === p.id
                           ? 'bg-accent/20 border-accent text-accent'
                           : 'bg-[#151515] border-[#222222] text-gray-300 hover:border-white/20'
@@ -234,7 +234,7 @@ export const ErstgespraechModal: React.FC<ErstgespraechModalProps> = ({
                   placeholder="z.B. Alex Smith"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full bg-[#151515] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-accent transition-colors"
+                  className="w-full bg-[#151515] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-[#8A8A8A] focus:outline-none focus:border-accent transition-colors"
                 />
               </div>
 
@@ -248,7 +248,7 @@ export const ErstgespraechModal: React.FC<ErstgespraechModalProps> = ({
                   placeholder="deine@email.de"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full bg-[#151515] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-accent transition-colors"
+                  className="w-full bg-[#151515] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-[#8A8A8A] focus:outline-none focus:border-accent transition-colors"
                 />
               </div>
             </div>
@@ -275,7 +275,7 @@ export const ErstgespraechModal: React.FC<ErstgespraechModalProps> = ({
                         timePreference: t.id as BookingData['timePreference'],
                       })
                     }
-                    className={`min-h-[44px] py-2.5 px-2.5 rounded-none text-xs font-medium border transition-all text-center ${
+                    className={`min-h-[44px] py-2.5 px-2.5 rounded-none text-xs font-medium border transition-[background-color,border-color,color,box-shadow,transform,opacity] text-center ${
                       formData.timePreference === t.id
                         ? 'bg-accent/20 border-accent text-accent'
                         : 'bg-[#151515] border-[#222222] text-gray-400 hover:border-white/20'
@@ -301,7 +301,7 @@ export const ErstgespraechModal: React.FC<ErstgespraechModalProps> = ({
                       key={day}
                       type="button"
                       onClick={() => handleDayToggle(day)}
-                      className={`min-h-[44px] px-3 py-2.5 rounded-none text-xs font-medium border transition-all ${
+                      className={`min-h-[44px] px-3 py-2.5 rounded-none text-xs font-medium border transition-[background-color,border-color,color,box-shadow,transform,opacity] ${
                         selected
                           ? 'bg-accent text-white border-accent font-bold'
                           : 'bg-[#151515] border-[#222222] text-gray-400 hover:border-white/20'
@@ -324,7 +324,7 @@ export const ErstgespraechModal: React.FC<ErstgespraechModalProps> = ({
                 placeholder="z.B. Stressabbau, Haltung, Vorbereitung auf Sommer, etc."
                 value={formData.notes}
                 onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-                className="w-full bg-[#151515] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-accent transition-colors resize-none"
+                className="w-full bg-[#151515] border border-[#222222] rounded-none px-4 py-2.5 text-sm text-white placeholder-[#8A8A8A] focus:outline-none focus:border-accent transition-colors resize-none"
               />
             </div>
 
@@ -354,7 +354,7 @@ export const ErstgespraechModal: React.FC<ErstgespraechModalProps> = ({
               <div className="flex flex-col sm:flex-row gap-3">
                 <button
                   type="submit"
-                  className="flex-1 bg-accent hover:bg-accent-hover text-white py-3.5 rounded-none font-bold uppercase tracking-wider text-xs transition-all flex items-center justify-center gap-2 cursor-pointer shadow-lg"
+                  className="flex-1 bg-accent hover:bg-accent-hover text-white py-3.5 rounded-none font-bold uppercase tracking-wider text-xs transition-[background-color,border-color,color,box-shadow,transform,opacity] flex items-center justify-center gap-2 cursor-pointer shadow-lg"
                 >
                   <Mail className="w-4 h-4" />
                   <span>Per E-Mail senden</span>
@@ -362,13 +362,13 @@ export const ErstgespraechModal: React.FC<ErstgespraechModalProps> = ({
                 <button
                   type="button"
                   onClick={() => handleSend('whatsapp')}
-                  className="flex-1 bg-[#151515] hover:bg-[#1a1a1a] border border-[#222222] hover:border-accent/50 text-white py-3.5 rounded-none font-bold uppercase tracking-wider text-xs transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  className="flex-1 bg-[#151515] hover:bg-[#1a1a1a] border border-[#222222] hover:border-accent/50 text-white py-3.5 rounded-none font-bold uppercase tracking-wider text-xs transition-[background-color,border-color,color,box-shadow,transform,opacity] flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <MessageCircle className="w-4 h-4 text-accent" />
                   <span>Per WhatsApp</span>
                 </button>
               </div>
-              <div className="text-center text-[11px] text-muted flex items-center justify-center gap-1">
+              <div className="text-center text-xs text-muted flex items-center justify-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-accent" />
                 <span>Geschützter Rahmen & absolute Diskretion</span>
               </div>

@@ -55,7 +55,7 @@ export const Footer: React.FC<FooterProps> = ({
                 href="https://www.instagram.com/nataliezimmermann_ger/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 glass-panel flex items-center justify-center text-[#A0A0A0] hover:text-accent hover:border-accent transition-all"
+                className="w-9 h-9 glass-panel flex items-center justify-center text-[#A0A0A0] hover:text-accent hover:border-accent transition-[background-color,border-color,color,box-shadow,transform,opacity]"
                 aria-label="Instagram"
               >
                 <Instagram className="w-4 h-4" />
@@ -68,7 +68,7 @@ export const Footer: React.FC<FooterProps> = ({
                 }
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 glass-panel flex items-center justify-center text-[#A0A0A0] hover:text-accent hover:border-accent transition-all"
+                className="w-9 h-9 glass-panel flex items-center justify-center text-[#A0A0A0] hover:text-accent hover:border-accent transition-[background-color,border-color,color,box-shadow,transform,opacity]"
                 aria-label="WhatsApp Contact"
               >
                 <MessageCircle className="w-4 h-4" />
@@ -98,7 +98,7 @@ export const Footer: React.FC<FooterProps> = ({
             <div className="pt-2">
               <button
                 onClick={onOpenBooking}
-                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-accent hover:text-white transition-colors border-b border-accent/40 pb-0.5 cursor-pointer"
+                className="inline-flex items-center gap-2 min-h-[44px] text-xs font-bold uppercase tracking-wider text-accent hover:text-white transition-colors border-b border-accent/40 pb-0.5 cursor-pointer"
               >
                 <span>Erstgespräch anfragen</span>
                 <span>→</span>

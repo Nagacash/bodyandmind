@@ -42,9 +42,9 @@ export const FormPage: React.FC<FormPageProps> = ({ onOpenBooking }) => {
               { title: 'Stabilität', desc: 'Gezieltes Rumpf- und Gelenktraining für eine aufrechte Haltung und Schmerzfreiheit im Sitz- oder Stehalltag.' },
               { title: 'Leistungsfähigkeit', desc: 'Ganzheitliche Athletik zur Verbesserung von Ausdauer, Beweglichkeit und körperlichen Belastungsreserven.' },
             ].map((item) => (
-              <div key={item.title} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-all">
+              <div key={item.title} className="p-8 glass-panel space-y-4 hover:border-accent/30 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <h3 className="font-display text-xl text-white font-normal uppercase">{item.title}</h3>
-                <p className="text-xs text-muted leading-relaxed">{item.desc}</p>
+                <p className="text-sm text-muted leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -78,7 +78,7 @@ export const FormPage: React.FC<FormPageProps> = ({ onOpenBooking }) => {
               ].map((benefit, i) => (
                 <div key={i} className="benefit-strip py-3">
                   <h4 className="text-xs font-bold text-white mb-0.5">{benefit.title}</h4>
-                  <p className="text-[11px] text-muted">{benefit.desc}</p>
+                  <p className="text-xs text-muted">{benefit.desc}</p>
                 </div>
               ))}
             </div>
@@ -102,9 +102,9 @@ export const FormPage: React.FC<FormPageProps> = ({ onOpenBooking }) => {
               { title: 'Strength Training', desc: 'Gezielte Hypertrophie und Maximalkraftsteigerung mit progressiver Belastungssteuerung.' },
               { title: 'Mobility Training', desc: 'Gezielte Erweiterung des schmerzfreien Bewegungsausmaßes aller Hauptgelenke.' },
             ].map((m) => (
-              <div key={m.title} className="p-6 glass-panel space-y-2 hover:border-accent/30 transition-all">
+              <div key={m.title} className="p-6 glass-panel space-y-2 hover:border-accent/30 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <h3 className="font-display text-lg text-accent font-normal uppercase">{m.title}</h3>
-                <p className="text-xs text-muted leading-relaxed">{m.desc}</p>
+                <p className="text-sm text-muted leading-relaxed">{m.desc}</p>
               </div>
             ))}
           </div>
