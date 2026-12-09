@@ -100,6 +100,7 @@ export const AngebotePage: React.FC<AngebotePageProps> = ({ onOpenBooking }) => 
               </div>
             ))}
           </div>
+          <p className="text-xs text-muted">Der Ernährungsplan ist ab dem 8-Wochen-Programm bereits enthalten.</p>
         </section>
       </RevealOnScroll>
 
